@@ -1,6 +1,8 @@
 // @ts-ignore
 import Parser, { Query } from 'tree-sitter'
 // @ts-ignore
+import Cpp from 'tree-sitter-cpp'
+// @ts-ignore
 import Csharp from 'tree-sitter-c-sharp'
 // @ts-ignore
 import Go from 'tree-sitter-go'
@@ -52,6 +54,9 @@ export class NodeParserAdapter implements ParserAdapter {
         break
       case 'go':
         this.parser.setLanguage(Go)
+        break
+      case 'cpp':
+        this.parser.setLanguage(Cpp)
         break
       default:
         throw new Error(`Unsupported language: ${languageName}`)

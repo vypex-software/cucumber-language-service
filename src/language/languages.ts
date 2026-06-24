@@ -1,3 +1,4 @@
+import { cppLanguage } from './cppLanguage.js'
 import { csharpLanguage } from './csharpLanguage.js'
 import { goLanguage } from './goLanguage.js'
 import { javaLanguage } from './javaLanguage.js'
@@ -19,6 +20,7 @@ const languageByName: Record<LanguageName, Language> = {
   python: pythonLanguage,
   javascript: javascriptLanguage,
   go: goLanguage,
+  cpp: cppLanguage,
 }
 
 export function getLanguage(languageName: LanguageName): Language {

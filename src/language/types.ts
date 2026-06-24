@@ -45,6 +45,7 @@ export const LanguageNames = [
   'rust',
   'javascript',
   'go',
+  'cpp',
 ] as const
 export type LanguageName = (typeof LanguageNames)[number]
 

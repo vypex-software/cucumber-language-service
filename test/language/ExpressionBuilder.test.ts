@@ -18,6 +18,7 @@ const cucumberExpressionsSupport: Set<LanguageName> = new Set([
   'ruby',
   'rust',
   'tsx',
+  'cpp',
 ])
 
 function defineContract(makeParserAdapter: () => ParserAdapter) {

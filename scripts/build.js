@@ -45,6 +45,11 @@ const languages = [
     dir: '',
     wasm: 'go',
   },
+  {
+    npm: 'tree-sitter-cpp',
+    dir: '',
+    wasm: 'cpp',
+  },
 ]
 
 // Build wasm parsers for supported languages
